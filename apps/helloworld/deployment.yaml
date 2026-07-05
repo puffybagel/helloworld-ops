@@ -17,6 +17,6 @@ spec:
         - name: ghcr-secret
       containers:
         - name: helloworld
-          image: ghcr.io/puffybagel/helloworld:latest
+          image: ghcr.io/puffybagel/helloworld:ffca7dae591d18ac9de35f3d8e900065f8c6e273
           ports:
             - containerPort: 80
